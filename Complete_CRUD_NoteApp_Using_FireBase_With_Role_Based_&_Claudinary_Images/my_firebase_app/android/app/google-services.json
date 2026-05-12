@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "169435266486",
+    "project_id": "noteapp2407b1",
+    "storage_bucket": "noteapp2407b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169435266486:android:ca97bedb07a2a68607d517",
+        "android_client_info": {
+          "package_name": "com.example.my_firebase_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5lrjb2afevFQaAT4D58ap1I1RPjLsago"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169435266486:android:93bec238d4d40c5507d517",
+        "android_client_info": {
+          "package_name": "com.example.my_note_app_2407B1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5lrjb2afevFQaAT4D58ap1I1RPjLsago"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
